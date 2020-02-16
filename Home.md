@@ -7,7 +7,9 @@ Target format = Base filename YYYY-MM-DD HH-MM-SS_XX.ext where:
 * ext = extension
 
 Base filename is specified when running the program
+
 YYYY-MM-DD HH-MM-SS are extracted from the existing filename
+
 ext is unchanged from the existing filename
 
 Source filenames can be in the following formats:
