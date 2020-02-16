@@ -1,10 +1,10 @@
 Photos-Renamer will rename photos (or any files!) to match a different format.
 
-Target format = Base filename YYYY-MM-DD HH-MM-SS_XX.ext
-YYYY-MM-DD = year, month, day
-HH-MM-SS = hour, minute, second
-_XX = optional two digit numeric addition to ensure that all photos have unique names
-ext = extension
+Target format = Base filename YYYY-MM-DD HH-MM-SS_XX.ext where:
+* YYYY-MM-DD = year, month, day
+* HH-MM-SS = hour, minute, second
+* _XX = optional two digit numeric addition to ensure that all photos have unique names
+* ext = extension
 
 Base filename is specified when running the program
 YYYY-MM-DD HH-MM-SS are extracted from the existing filename
